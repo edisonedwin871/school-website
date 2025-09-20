@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gallery — Bright Future Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg width="40" height="40" viewBox="0 0 100 100"><rect x="8" y="18" width="84" height="60" rx="8" fill="#0b3d91"></rect><path d="M20 70 L50 30 L80 70 Z" fill="#ffdd57"></path></svg>
+        <span class="brand-text">Bright Future Academy</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1600&q=80" alt="Gallery Hero">
+      <div class="page-hero-content container">
+        <h1>School Gallery</h1>
+        <p class="lead">Explore our beautiful campus, classrooms, and exciting events.</p>
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Photo Highlights</h2>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1600195077073-6f3a604c8b52?auto=format&fit=crop&w=800&q=80" alt="School Building">
+        <img src="https://images.unsplash.com/photo-1558024920-b896d964fc67?auto=format&fit=crop&w=800&q=80" alt="Classroom">
+        <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80" alt="Library">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Computer Lab">
+        <img src="https://images.unsplash.com/photo-1509062524492-7022c703ac94?auto=format&fit=crop&w=800&q=80" alt="Students Learning">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="School Event">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="Sports Day">
+        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80" alt="Science Lab">
+        <img src="https://images.unsplash.com/photo-1600195077073-6f3a604c8b52?auto=format&fit=crop&w=800&q=80" alt="Playground">
+        <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=800&q=80" alt="Art Class">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Graduation Ceremony">
+        <img src="https://images.unsplash.com/photo-1524499982521-1ffd58dd89ea?auto=format&fit=crop&w=800&q=80" alt="Students Group">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="Teacher in Class">
+        <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=800&q=80" alt="Science Experiment">
+        <img src="https://images.unsplash.com/photo-1543269664-4e85f5e1ff6f?auto=format&fit=crop&w=800&q=80" alt="Library Books">
+        <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=80" alt="Sports Field">
+        <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=800&q=80" alt="Teacher Teaching">
+        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=80" alt="School Bus">
+        <img src="https://images.unsplash.com/photo-1510936111840-65e151ad71bb?auto=format&fit=crop&w=800&q=80" alt="School Corridor">
+        <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Outdoor Class">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=80" alt="School Competition">
+        <img src="https://images.unsplash.com/photo-1517673132405-6f3c73054e12?auto=format&fit=crop&w=800&q=80" alt="Students Studying">
+        <img src="https://images.unsplash.com/photo-1544717305-996b815c338c?auto=format&fit=crop&w=800&q=80" alt="Debate Session">
+        <img src="https://images.unsplash.com/photo-1558024920-b896d964fc67?auto=format&fit=crop&w=800&q=80" alt="Class Group Activity">
+        <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=800&q=80" alt="School Band">
+        <img src="https://images.unsplash.com/photo-1521747116042-5a810fda9664?auto=format&fit=crop&w=800&q=80" alt="School Assembly">
+        <img src="https://images.unsplash.com/photo-1509057199576-632a47484ece?auto=format&fit=crop&w=800&q=80" alt="Class Discussion">
+        <img src="https://images.unsplash.com/photo-1524499982521-1ffd58dd89ea?auto=format&fit=crop&w=800&q=80" alt="Reading Time">
+        <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=80" alt="Sports Team">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Graduation Moment">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h4>Contact</h4>
+        <p>Bright Future Academy<br>12 Unity Road, Education District, Lagos</p>
+        <p>Email: <a href="mailto:info@brightfutureacademy.com">info@brightfutureacademy.com</a> | Phone: +234 812 345 6789</p>
+      </div>
+      <div class="links">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="credits">
+        <p>&copy; 2025 Bright Future Academy</p>
+        <p class="muted">Designed with care • Accessible • Responsive</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

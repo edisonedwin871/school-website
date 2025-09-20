@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bright Future Academy — Home</title>
+
+  <!-- Modern system font (no-cost) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Inline simple school mark as SVG (scales perfectly) -->
+      <a class="brand" href="index.html" aria-label="Bright Future Academy Home">
+        <svg width="40" height="40" viewBox="0 0 100 100" role="img" aria-hidden="true">
+          <rect x="8" y="18" width="84" height="60" rx="8" fill="#0b3d91"></rect>
+          <path d="M20 70 L50 30 L80 70 Z" fill="#ffdd57"></path>
+        </svg>
+        <span class="brand-text">Bright Future Academy</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-controls="mainNav" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Welcome banner">
+    <!-- hero image: loaded via Unsplash random-by-query for variety -->
+    <img
+      class="hero-img"
+      src="https://source.unsplash.com/1600x900/?school,campus"
+      alt="School campus and green lawn"
+      loading="lazy"
+    >
+    <div class="hero-content container">
+      <h1>Education that prepares leaders of tomorrow</h1>
+      <p class="lead">Bright Future Academy blends scholarly excellence with character, creativity and compassion.</p>
+      <div class="hero-cta">
+        <a href="admission.html" class="btn btn-primary">Apply Now</a>
+        <a href="about.html" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro container">
+      <div class="intro-grid">
+        <article>
+          <h2>About Bright Future</h2>
+          <p>Founded in 1998, Bright Future Academy has a long record of academic excellence, civic engagement, and inclusive student life. Our students consistently perform above national averages while developing leadership and practical problem-solving skills.</p>
+          <p class="muted">Principal: <strong>Dr. Amaka Okoye</strong></p>
+        </article>
+
+        <aside class="stats">
+          <div class="stat">
+            <h3>1,200+</h3>
+            <p>Students</p>
+          </div>
+          <div class="stat">
+            <h3>60</h3>
+            <p>Experienced Teachers</p>
+          </div>
+          <div class="stat">
+            <h3>25+</h3>
+            <p>Clubs & Activities</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Key features -->
+    <section class="features container" aria-label="Key features">
+      <div class="feature">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 6v11a1 1 0 0 1-1 1h-4v-7H10v7H6a1 1 0 0 1-1-1V8l7-6z"/></svg>
+        <h4>Strong Academics</h4>
+        <p>Thoughtful curriculum and small class sizes help each student excel.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>
+        <h4>Modern Facilities</h4>
+        <p>ICT labs, science suites and a library that supports research and creativity.</p>
+      </div>
+      <div class="feature">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1 4h4l-3 2 1 4-3-2-3 2 1-4-3-2h4z"/></svg>
+        <h4>Arts & Sports</h4>
+        <p>Broad co-curricular program including music, drama, football and athletics.</p>
+      </div>
+    </section>
+
+    <!-- Latest news -->
+    <section class="news container" aria-label="Latest news and announcements">
+      <h3>Latest News</h3>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://source.unsplash.com/400x300/?students,library" alt="Students in the library" loading="lazy">
+          <div class="card-body">
+            <time datetime="2025-09-01">Sep 1, 2025</time>
+            <h4>Admissions open for 2025/2026</h4>
+            <p>Applications are open for all grade levels. Submit your application online or visit our admissions office.</p>
+            <a href="admission.html" class="read-more">Read more →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://source.unsplash.com/400x300/?science,lab,students" alt="Students in a science lab" loading="lazy">
+          <div class="card-body">
+            <time datetime="2025-08-18">Aug 18, 2025</time>
+            <h4>New STEM lab inaugurated</h4>
+            <p>The new STEM lab provides hands-on science and robotics opportunities for junior and senior students.</p>
+            <a href="#" class="read-more">Read more →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <img src="https://source.unsplash.com/400x300/?school,sports" alt="Students playing sports" loading="lazy">
+          <div class="card-body">
+            <time datetime="2025-07-05">Jul 5, 2025</time>
+            <h4>Inter-school athletics champions</h4>
+            <p>Our athletics team brought home the regional trophy — congratulations to all participants.</p>
+            <a href="#" class="read-more">Read more →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Quick gallery preview -->
+    <section class="gallery-preview container" aria-label="Gallery preview">
+      <h3>Campus Gallery</h3>
+      <div class="gallery-grid">
+        <img src="https://source.unsplash.com/800x600/?school,building" alt="School building" loading="lazy">
+        <img src="https://source.unsplash.com/800x600/?students,classroom" alt="Classroom" loading="lazy">
+        <img src="https://source.unsplash.com/800x600/?art,students" alt="Students in art class" loading="lazy">
+        <img src="https://source.unsplash.com/800x600/?football,students" alt="Sports field" loading="lazy">
+      </div>
+      <p class="gallery-cta"><a href="gallery.html" class="btn btn-outline">View full gallery</a></p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h4>Contact</h4>
+        <p>Bright Future Academy<br>12 Unity Road, Education District, Lagos</p>
+        <p>Email: <a href="mailto:info@brightfutureacademy.com">info@brightfutureacademy.com</a> | Phone: +234 812 345 6789</p>
+      </div>
+
+      <div class="links">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="credits">
+        <p>&copy; 2025 Bright Future Academy</p>
+        <p class="muted">Designed with care • Accessible • Responsive</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

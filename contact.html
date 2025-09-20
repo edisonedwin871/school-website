@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Bright Future Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .contact-card {
+      background: var(--card);
+      padding: 24px;
+      border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    .contact-card h3 {
+      margin-bottom: 12px;
+      color: var(--navy);
+    }
+
+    .contact-card p {
+      margin: 6px 0;
+    }
+
+    /* Contact Form */
+    .contact-form label {
+      display: block;
+      font-weight: 600;
+      margin: 12px 0 4px;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: var(--radius);
+      font-size: 1rem;
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      margin-top: 16px;
+      background: var(--navy);
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      font-size: 1rem;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: #062d6f;
+    }
+
+    /* Map */
+    .map-container iframe {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      border-radius: var(--radius);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg width="40" height="40" viewBox="0 0 100 100"><rect x="8" y="18" width="84" height="60" rx="8" fill="#0b3d91"></rect><path d="M20 70 L50 30 L80 70 Z" fill="#ffdd57"></path></svg>
+        <span class="brand-text">Bright Future Academy</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="page-hero">
+      <img class="hero-img" src="https://source.unsplash.com/1600x500/?contact,school" alt="Contact us">
+      <div class="page-hero-content container">
+        <h1>Contact Us</h1>
+        <p class="lead">We’re here to answer your questions and guide you through admissions.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT INFO & FORM -->
+    <section class="container section">
+      <h2>Get in Touch</h2>
+      <div class="contact-wrapper">
+        <!-- Contact Info -->
+        <div class="contact-card">
+          <h3>Contact Information</h3>
+          <p><strong>Address:</strong> 12 Unity Road, Education District, Lagos</p>
+          <p><strong>Email:</strong> <a href="mailto:info@brightfutureacademy.com">info@brightfutureacademy.com</a></p>
+          <p><strong>Phone:</strong> +234 812 345 6789</p>
+          <p><strong>Office Hours:</strong> Mon–Fri, 8:00 AM – 4:00 PM</p>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-card">
+          <h3>Send Us a Message</h3>
+          <form class="contact-form" action="#" method="POST">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="container section map-container">
+      <h2>Find Us</h2>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.466342076353!2d3.3792!3d6.5244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8c39b0bde5ef%3A0xa2f6fdfda3f0d9c7!2sLagos%20State!5e0!3m2!1sen!2sng!4v1234567890"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h4>Contact</h4>
+        <p>Bright Future Academy<br>12 Unity Road, Education District, Lagos</p>
+        <p>Email: <a href="mailto:info@brightfutureacademy.com">info@brightfutureacademy.com</a> | Phone: +234 812 345 6789</p>
+      </div>
+      <div class="links">
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="admission.html">Admission</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="credits">
+        <p>&copy; 2025 Bright Future Academy</p>
+        <p class="muted">Designed with care • Accessible • Responsive</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
